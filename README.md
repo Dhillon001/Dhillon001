@@ -169,43 +169,46 @@ A **multi-agent pull-request reviewer** that would rather say nothing than say s
 ## 🤖 AI Meeting Assistant
 
 [![Repository](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github)](https://github.com/Dhillon001/AI-Meeting-Assistant)
+![OpenAI](https://img.shields.io/badge/GPT--4.1--mini-structured%20outputs-412991?style=flat-square&logo=openai&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=next.js&logoColor=white)
 
-An AI-powered application that transforms meeting transcripts into structured and actionable information.
+A **second brain for meetings.** Paste a raw transcript and get back a summary, the projects and features discussed, and a TODO list with owners and deadlines — organized like a product manager would.
 
-### ✨ Features
+### ✨ Highlights
 
-- 📝 Meeting transcript analysis
-- 🧠 AI-generated summaries
-- 📋 Automatic TODO extraction
-- 👤 Task owner extraction
-- 📅 Deadline extraction
-- 📁 Project organization
-- 🔌 Structured JSON API
+- 📝 **Transcript in, structured insight out** — summary, projects, features discussed, and tasks (each with owner, deadline and project)
+- 🔒 **Strict JSON-schema output** — OpenAI structured outputs with `strict: true`, so the UI renders typed data instead of parsing free text
+- 🚫 **Built not to make things up** — the prompt forbids inventing details, and anything unmentioned (owner, deadline, project) comes back empty instead of guessed
+- 🔑 **Server-side API route** — the OpenAI key never reaches the browser; input is validated (20 to 100,000 characters) with clean error responses
+- 🧩 **Typed end to end** — shared TypeScript types between API and UI, with prompts kept separate from code for easy tuning
+- 🗄️ **Persistence-ready** — Supabase client scaffolded for saving meetings by project
 
 ### 🛠️ Stack
 
-`Next.js` `TypeScript` `React` `OpenAI API` `Tailwind CSS` `Node.js` `Vercel`
+`Next.js 15` `TypeScript` `React` `Tailwind CSS` `OpenAI API` `Node.js` `Supabase` `Vercel`
 
 ---
 
-## 📊 KPMG Trusted AI Dashboard
+## 📊 KPMG Trusted AI — Carbon, Cost & ROI of LLMs
 
 [![Repository](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github)](https://github.com/Dhillon001/kpmg-trusted-ai-dashboard)
+![Fellowship](https://img.shields.io/badge/Break%20Through%20Tech%20AI%20%C3%97%20KPMG-00338d?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-Interactive dashboard exploring the relationship between **AI performance, cost, energy consumption, carbon emissions, and sustainability**.
+**Which LLM is actually worth running?** A fellowship project with KPMG's Trusted AI team, *"Quantifying the Carbon, Cost, and ROI Footprint of LLMs"*: a data analysis across three sources, turned into an interactive dashboard that compares models on cost, energy, emissions and ROI.
 
-### 📈 Metrics
+### ✨ Highlights
 
-- 💵 Cost per model run
-- ⚡ Energy consumption
-- 🌎 CO₂ emissions
-- 🪙 Tokens per dollar
-- ♻️ Sustainability score
-- 📊 ROI analysis
+- 🗃️ **Three data sources combined** — the Hugging Face LLM Energy dataset, the Harvard/BCG Productivity Study and the Anthropic Economic Index
+- 🔍 **Finding:** text complexity barely affects energy use (correlation under 0.1); **model size and response length** drive it, confirmed with PCA and a decision tree where response token length was the top predictor
+- ♻️ **Smaller models win on ROI** — e.g. Gemma-2B beats Llama-70B on tokens per dollar and emissions, with cost and CO₂ scaling roughly with model size
+- 📐 **Data-driven ROI model** plus a combined **ROI-sustainability score** (tokens per dollar ÷ grams of CO₂)
+- 📊 **Interactive Streamlit dashboard** comparing 6 open models (Gemma, Llama 3, CodeLlama) with a metric selector, bar charts and a cost-vs-emissions trade-off plot
+- 👥 Built with a team of five through the Break Through Tech AI fellowship
 
 ### 🛠️ Stack
 
-`Python` `Pandas` `NumPy` `Streamlit` `Matplotlib` `Plotly`
+`Python` `Pandas` `NumPy` `Scikit-learn` `Streamlit` `Matplotlib` `Seaborn` `Plotly`
 
 ---
 
