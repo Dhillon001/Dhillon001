@@ -212,27 +212,30 @@ A **second brain for meetings.** Paste a raw transcript and get back a summary, 
 
 ---
 
-## 🏙️ NYC Airbnb Machine Learning
+## 🏙️ NYC Airbnb Price Classification
 
 [![Repository](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github)](https://github.com/Dhillon001/NYC-Airbnb)
+![Accuracy](https://img.shields.io/badge/accuracy-~82%25-2ea44f?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 
-End-to-end machine learning project predicting whether an NYC Airbnb listing costs more than **$100/night**.
+**Is this listing over $100 a night?** An end-to-end machine learning project, from problem definition to a tuned model, that predicts whether an NYC Airbnb listing is priced above $100 using listing and host features.
 
-### 🧠 Models
+### ✨ Highlights
 
-- Logistic Regression
-- Random Forest
-- GridSearchCV
-- Feature engineering
-- Data preprocessing
-- Model evaluation
-
-### 📈 Results
+- 🧾 **~28,000 listings** with 50+ features, reduced to 8 complete, interpretable ones (superhost, room type, capacity, bedrooms, bathrooms, beds, review ratings)
+- 🔍 **Full workflow** — EDA (price distribution, class balance, correlation heatmap), cleaning, one-hot encoding and scaling
+- 🧠 **Two models** — a Logistic Regression baseline, then a Random Forest tuned with `GridSearchCV`
+- 📈 **Results:** Logistic Regression ~81% accuracy; tuned Random Forest ~82% accuracy with 84% recall on the over-$100 class
+- 📊 **Evaluated beyond accuracy** — precision, recall, F1 and confusion matrix
 
 | Model | Accuracy |
 |---|---:|
 | Logistic Regression | ~81% |
-| Random Forest | ~82% |
+| Random Forest (tuned) | ~82% |
+
+### 🛠️ Stack
+
+`Python` `Pandas` `NumPy` `Scikit-learn` `Seaborn` `Matplotlib` `Jupyter`
 
 ---
 
@@ -240,23 +243,21 @@ End-to-end machine learning project predicting whether an NYC Airbnb listing cos
 
 [![Repository](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github)](https://github.com/Dhillon001/MyApplication1)
 [![Live Site](https://img.shields.io/badge/Live%20Portfolio-00C7B7?style=flat-square&logo=vercel)](https://my-application1-eight.vercel.app)
+![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=next.js&logoColor=white)
 
-Full-stack personal portfolio built as a production-style web application.
+**My personal site, built like a production app.** A responsive portfolio with a working contact form that validates on the server and saves messages to a real PostgreSQL database.
+
+### ✨ Highlights
+
+- 🎨 **Responsive, animated UI** — Next.js 15, React 19, Tailwind CSS 4 and Framer Motion
+- 📬 **Working contact form** — server-side validation with Zod, saved to PostgreSQL through Prisma
+- 🗄️ **Real database** — Neon-hosted PostgreSQL with Prisma migrations
+- 📄 **Resume and experience** presented as sections, with resume download and LinkedIn links
+- 🚀 **Deployed on Vercel** with a build script that runs the database migrations
 
 ### 🛠️ Stack
 
-`Next.js 15` `React` `TypeScript` `Tailwind CSS`  
-`Prisma` `PostgreSQL` `Zod` `Vercel`
-
-### ✨ Features
-
-- Responsive portfolio interface
-- Resume and experience presentation
-- Contact form with server-side validation
-- PostgreSQL persistence
-- Prisma ORM
-- API routes
-- Vercel deployment
+`Next.js 15` `React 19` `TypeScript` `Tailwind CSS` `Framer Motion` `Prisma` `PostgreSQL` `Zod` `Vercel`
 
 ---
 
