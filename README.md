@@ -141,6 +141,31 @@ A **multi-agent pull-request reviewer** that would rather say nothing than say s
 
 ---
 
+## 🚕 Robotaxi Dispatch Simulator
+
+[![Repository](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github)](https://github.com/Dhillon001/robotaxi-dispatch-sim)
+![Tests](https://img.shields.io/badge/47%20tests-passing-2ea44f?style=flat-square)
+![OpenStreetMap](https://img.shields.io/badge/data-OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
+
+**How should a robotaxi fleet dispatch, charge and maintain its cars?** A live, interactive simulator that runs a fleet on real city roads in 3D and compares strategies on wait time, utilization, breakdowns and battery health.
+
+### ✨ Highlights
+
+- 🗺️ **Real cities** — OpenStreetMap road networks for San Francisco, Las Vegas, Austin, Miami and Los Angeles, with a 3D buildings view, satellite toggle, light and dark themes
+- 🧠 **3 dispatch strategies** — greedy nearest-car, batched optimal assignment (Hungarian algorithm) and demand-aware repositioning
+- 🔧 **Reliability model** — cars wear out on a Weibull curve and strand riders when they fail; compare reactive repair with predictive maintenance
+- 🔋 **Battery and charging** — cars route to the least-busy charger and queue for plugs; click the map to place chargers and ask "what if one more?"
+- 🏁 **Strategy race** — two strategies side by side on identical riders with a live scoreboard
+- 🎥 **Follow a car** — a chase camera with turn-by-turn navigation for any robotaxi
+- 📈 **Live charts, demand heatmap and surge events**, plus a one-click headless policy comparison across random seeds
+- 📉 **Result:** batched dispatch cut average wait about 62% (318 s to 122 s) versus nearest-car on the test city; predictive maintenance cut breakdowns about 37%
+
+### 🛠️ Stack
+
+`Python` `FastAPI` `NumPy` `SciPy` `NetworkX` `OSMnx` `MapLibre GL` `pytest`
+
+---
+
 ## 🤖 AI Meeting Assistant
 
 [![Repository](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github)](https://github.com/Dhillon001/AI-Meeting-Assistant)
